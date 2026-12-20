@@ -5,21 +5,21 @@
 class ProtonFilter < Formula
   desc "Sync local Sieve files to Proton Mail filters"
   homepage "https://github.com/johnforeland/proton-filter-cli"
-  version "1.12.0"
+  version "1.12.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.0/proton-filter-cli_1.12.0_darwin_amd64.tar.gz"
-      sha256 "b9ce01752cf723cc502858d37e06dcd6dccc967ee2336db9d3806848f04c531d"
+      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.1/proton-filter-cli_1.12.1_darwin_amd64.tar.gz"
+      sha256 "a4830e83097f7de0bc3aab9ca1d757f603d1da3bf5e03064e7bbccdd4d06b7a7"
 
       define_method(:install) do
         bin.install "proton-filter"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.0/proton-filter-cli_1.12.0_darwin_arm64.tar.gz"
-      sha256 "e8d8f51108f1bb46e5c6bff52626b0f88743f8caa851ea9867ccadfc58f497bd"
+      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.1/proton-filter-cli_1.12.1_darwin_arm64.tar.gz"
+      sha256 "5d13ca07b9cbe0768b77a7fd0fd557fa9e433060805d28b1a1392366ba386e5f"
 
       define_method(:install) do
         bin.install "proton-filter"
@@ -29,15 +29,15 @@ class ProtonFilter < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.0/proton-filter-cli_1.12.0_linux_amd64.tar.gz"
-      sha256 "2003bee32a3c2ea4d3c2d3e140b2fdeff7e9ba2edb11222dc0f6596df1e072db"
+      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.1/proton-filter-cli_1.12.1_linux_amd64.tar.gz"
+      sha256 "7ecb0de560f293a6a3061472ed0da92d9c89c6793948f3a3fbddb39ebaa63eaf"
       define_method(:install) do
         bin.install "proton-filter"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.0/proton-filter-cli_1.12.0_linux_arm64.tar.gz"
-      sha256 "b320ac174d6054071b5145b5ed260e413fd16c020bac8b46d2d01ba53cd90fbd"
+      url "https://github.com/johnforeland/proton-filter-cli/releases/download/v1.12.1/proton-filter-cli_1.12.1_linux_arm64.tar.gz"
+      sha256 "a5f916d8b4bbd72da78084d4e44354e41f0467c99b6f09ee08fbe216b8d43345"
       define_method(:install) do
         bin.install "proton-filter"
       end
